@@ -1,5 +1,16 @@
 # @opendisplay/opendisplay
 
+> [!WARNING]
+> **This library is unmaintained.** It hasn't been updated since January 2026 and doesn't follow the
+> current OpenDisplay protocol (firmware 3.x). Its compression uses a 15-bit window that the firmware
+> refuses, BWR red is packed as (0,1) instead of (1,1), GRAY4 is packed as one 2-bit plane, and it
+> ignores rotation, the 0xB1 colour map and the frame layout.
+>
+> For a browser client, use the website's JavaScript instead:
+> [`opendisplay.org/httpdocs/js`](https://github.com/OpenDisplay/opendisplay.org/tree/main/httpdocs/js)
+> (`ble-common.js`, `od-frame-layout.js`). For Python, use
+> [py-opendisplay](https://github.com/OpenDisplay/py-opendisplay).
+
 TypeScript library for OpenDisplay BLE e-paper displays using Web Bluetooth API. Control your OpenDisplay devices directly from the browser.
 
 [![npm version](https://badge.fury.io/js/@opendisplay%2Fopendisplay.svg)](https://www.npmjs.com/package/@opendisplay/opendisplay)
